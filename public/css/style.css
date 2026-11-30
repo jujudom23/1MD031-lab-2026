@@ -1,64 +1,99 @@
 @import url('https://fonts.googleapis.com/css2?family=Agbalumo&family=Cormorant:wght@700&display=swap');
+@import 'https://fonts.googleapis.com/css?family=Pacifico|Dosis';
 body {
+    background-color: #faf7f2;
+    color: #2b2b2b;
+    font-family: arial;
     font-size: 12pt;
 }
-
-p {
-    color: red;
+.allergen {
+    font-weight: bold;
+    color: #20536E;
 }
 
-h1 {
-    font-family: 'Agbalumo';
-    font-size: 36pt;
-}
-main, header, footer, nav ul {
-    max-width: 40rem;
-    margin: 0 auto 0 auto;
-}
-main {
-    background-color: bisque;
+.subtitle {
+    font-weight: bold;
+    font-size: 1.1em;
+    margin-top: 10px;
+
 }
 
-/* nav ul li {
-    display: inline-block;
-    background-color: grey;
-    padding: 1em;
-    margin: 1em;
-} */
+#burgers {
+    background-color: black;
+    color: white;
+
+}
+#burgers h1 {
+    font-size: 20pt;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+#burgers div {
+    padding: 15px;
+    margin: 10px;
+}
+
+#contact h2 {
+    font-size: 20pt;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+button {
+    background-color: #536e20;
+    color: white;
+    cursor: pointer;
+    margin: 20px;
+}
+
+button:hover {
+    background-color: #3b206e;
+}
+
+section {
+    margin: 20px;
+    padding: 20px;
+    border: 5px dotted #3b206e;
+    
+}
 
 header {
-    background-image: url("../img/polacks.jpg");
-    background-size: cover;
+    position: relative;
+    margin-left: 20px;
+    margin-right: 20px;
+    height: 200px;
     overflow: hidden;
+}
+header img {
+    opacity: 0.5;
+    width: 100%;
+    height: auto;
+}
+header h1 {
+    position: absolute;
+    top: 50px;
+    left: 40px;
+    font-size: 36pt;
+    font-weight: bold;
+    color: #3b206e;
+    margin: 0;
+}
+
+.wrapper {
+    display: grid;
+    grid-template-columns: 33% 33% 33%;
+    gap: 10px;
+}
+
+.wrapper h1{
+    font-size: 14pt;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.wrapper img {
     width: 100%;
     height: 200px;
-    opacity: 0.5;
-}
-
-header h1 {
-    width:40rem;
-    margin: 0 auto;
-    text-align: center;
-}
-
-nav ul {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, 9.25em);
-    gap: 1em;
-    padding: 0;
-}
-
-nav li {
-    display: block;
-    background-color: grey;
-    padding: 1em;
-}
-
-.Very-good {
-    color: green;
-}
-
-.Master {
-    color: green;
-    font-weight: bold;
+    object-fit: cover; /* crops images so that they dont stretch */
 }
