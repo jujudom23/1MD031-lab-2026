@@ -3,50 +3,56 @@
    <head>
        <title>Burger Ordering Website</title>
        <meta charset="utf-8"/>
+       <link rel="stylesheet" type="text/css" href="css/reset.css">
+       <link rel="stylesheet" type="text/css" href="css/style.css">
    </head>
    <body>
         <header> 
+            
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiRz7JZJAo2J14VE8fl3hSAa4klNfSZriNtC1-V2T4PGA4uMEl_-fYdA8&s=10" alt="Garden" title="Garden" >
             <h1> Burgers Online </h1>
         </header>
-        <nav> Menu items</nav>
         <main> 
-            <section>
+            <section id="burgers">
                 <h1> Select Burger </h1>
-                <p1> Here you can select your meal</p1>
-                <div style="display: inline-block">
+                <p> Here you can select your meal</p>
+                <div class="wrapper"> 
+                <div>
                     <h1>Smash Burger</h1>
-                     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS04SQtGqoj7x1Ug1j1G6hiSpsILzI_2hk3kqSA9bPHAg&s=10" alt ="Smash Burger" title="Smash Burger" style = "width: 300px">
+                     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS04SQtGqoj7x1Ug1j1G6hiSpsILzI_2hk3kqSA9bPHAg&s=10" alt ="Smash Burger" title="Smash Burger" style = "width: 100%">
                     <dl>
-                        <dt> Allergens</dt>
-                            <dd> Gluten, Lactose, Eggs</dd>
-                        <dt> Ingredients</dt>
+                        <dt class="subtitle">Allergens</dt>
+                            <dd><span class="allergen">Gluten, Lactose</span>, Eggs</dd>
+                        <dt class="subtitle">Ingredients</dt>
                             <dd> Bread, Cheese, Meat, Eggs, Mayonaise,</dd>
                      </dl>
+                     
                 </div>
-                <div style="display: inline-block">
+                <div>
                     <h1>Chicken Burger</h1>
-                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlDokuuur6MkQYWit-Y7NKPQaTNT0yxXO7HpS2JJ18bg&s=10" alt ="Chicken Burger" title="Chicken Burger" style ="width: 300px">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlDokuuur6MkQYWit-Y7NKPQaTNT0yxXO7HpS2JJ18bg&s=10" alt ="Chicken Burger" title="Chicken Burger" style ="width: 100%">
                     <dl>
-                        <dt> Allergens</dt>
-                            <dd> Gluten, Lactose, Eggs, Chicken</dd>
-                        <dt> Ingredients</dt>
+                        <dt class="subtitle"> Allergens</dt>
+                            <dd><span class="allergen">Gluten, Lactose</span>, Eggs, Chicken</dd>
+                        <dt class="subtitle"> Ingredients</dt>
                             <dd>Bread, Chicken, Tomato</dd>
                     </dl>
                 </div>
-                <div style="display: inline-block">
-                    <h1>Haloumi Burger</h1>
-                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQ01J8ycUA9fDM4cydzxlpFMhaBKzU1RDvBjSXgr8s4w&s=10" alt ="Halloumi Burger" title="Halloumi Burger" style ="width: 300px">
+                <div>
+                    <h1>Halloumi Burger</h1>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQ01J8ycUA9fDM4cydzxlpFMhaBKzU1RDvBjSXgr8s4w&s=10" alt ="Halloumi Burger" title="Halloumi Burger" style ="width: 100%">
                     <dl>
-                        <dt> Allergens</dt>
-                            <dd> Gluten, Lactose, Eggs, Halloumi</dd>
-                        <dt> Ingredients</dt>
+                        <dt class="subtitle"> Allergens</dt>
+                            <dd><span class="allergen">Gluten, Lactose</span>, Halloumi</dd>
+                        <dt class="subtitle"> Ingredients</dt>
                             <dd>Bread, Halloumi, Tomato</dd>
                     </dl>
+                    </div>
                 </div>
             </section>
             <section id="contact">
                 <h2> Your information </h2>
-                <p2> Fill out your information </p2>
+                <p> Fill out your information </p>
                 <form>
                     <p>
                     <label for="fullname">Full name</label><br>
@@ -58,7 +64,7 @@
                     </p>
                      <p>
                     <label for="street">Street</label><br>
-                    <input type="text" id="streetname" name="st" placeholder="Street name">
+                    <input type="text" id="street" name="st" placeholder="Street name">
                     </p>
                      <p>
                     <label for="house">House</label><br>
@@ -96,7 +102,8 @@
     </main>
     <hr>
     <footer>
-        end notes
+        &copy; 2026 Burgers Online
     </footer>
   </body>
   </html>
+
