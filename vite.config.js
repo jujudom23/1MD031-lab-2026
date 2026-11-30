@@ -1,3 +1,5 @@
+//making sure git state is recovered, ignore this
+
 import { fileURLToPath, URL } from 'node:url'
 
 import { defineConfig } from 'vite'
